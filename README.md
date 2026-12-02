@@ -79,7 +79,7 @@ Expected result: `All tests passed!` (8 tests: 4 for the status rule, 2 for days
 
 | List | Add / Edit form | Detail | Delete dialog |
 |---|---|---|---|
-| ![List](screenshots/list.png) | ![Form](screenshots/form.png) | ![Detail](screenshots/detail.png) | ![Delete](screenshots/delete.png) |
+| ![List](screenshots/list.jpg) | ![Form](screenshots/form.jpg) | ![Detail](screenshots/detail.jpg) | ![Delete](screenshots/delete.jpg) |
 
 ## One thing I would improve
 
