@@ -2,7 +2,7 @@
 
 GIN528 Mobile Programming, Final Exam Part 1 (take-home), Fall 2026/2027
 
-- **Name:** Emilio LASTNAME
+- **Name:** Emilio Constantine
 - **Student ID:** 202301369
 
 PocketPantry lets you record the food you have at home and shows what expires soon, so you use it in time.

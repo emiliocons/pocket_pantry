@@ -213,6 +213,7 @@ class _EditScreenState extends State<EditScreen> {
                     decoration: const InputDecoration(
                       labelText: 'Quantity',
                       border: OutlineInputBorder(),
+                      errorMaxLines: 2, // show the full error message
                     ),
                     validator: (value) {
                       final q = int.tryParse((value ?? '').trim());
@@ -229,6 +230,7 @@ class _EditScreenState extends State<EditScreen> {
                     decoration: const InputDecoration(
                       labelText: 'Unit',
                       border: OutlineInputBorder(),
+                      errorMaxLines: 2,
                     ),
                     items: units
                         .map((u) => DropdownMenuItem(value: u, child: Text(u)))
