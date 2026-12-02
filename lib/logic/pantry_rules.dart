@@ -49,3 +49,7 @@ List<PantryItem> sortItems(List<PantryItem> items, DateTime today) {
   });
   return sorted;
 }
+
+// Shows a date as dd/mm/yyyy, e.g. 03/12/2026
+String formatDate(DateTime d) =>
+    '${d.day.toString().padLeft(2, '0')}/${d.month.toString().padLeft(2, '0')}/${d.year}';
